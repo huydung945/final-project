@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HTML5 Sample Project — Discovering Web Basics</title>
+  <meta name="description" content="A small HTML5 sample page demonstrating semantic elements, a list, three images, and an external link.">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f7fafc;
+      color: #0b1724;
+    }
+    header, footer {
+      background: #0b5cff;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 10px 0 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 0;
+      margin: 0;
+    }
+    section {
+      padding: 40px 0;
+    }
+    h2 {
+      margin-top: 0;
+      text-align: center;
+    }
+    /* Full-width gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+    }
+    figure {
+      margin: 0;
+    }
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    figure figcaption {
+      text-align: center;
+      padding: 5px;
+      background: #fff;
+    }
+    /* Full-width background for aside */
+    aside {
+      background: #eef6ff;
+      padding: 40px;
+      text-align: center;
+    }
+    footer {
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Discovering Web Basics</h1>
+    <p>A short HTML5 sample project — by Vũ Huy Dũng</p>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#topics">Topics</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About this project</h2>
+      <p style="text-align:center; max-width:1000px; margin:auto;">
+        This is a valid HTML5 page created to meet Coursera's final project requirements: it includes a doctype, head, body, at least three semantic tags (header, main, footer), a list with 3+ items, three images, and one external link.
+      </p>
+    </section>
+
+    <section id="gallery">
+      <h2>Image Gallery</h2>
+      <div class="gallery">
+        <figure>
+          <img src="https://picsum.photos/id/1015/1920/1080" alt="Mountain lake at sunrise">
+          <figcaption>Mountain lake at sunrise</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/id/1016/1920/1080" alt="Forest trail in autumn">
+          <figcaption>Forest trail in autumn</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/id/1025/1920/1080" alt="Close-up portrait of a dog">
+          <figcaption>Friendly dog portrait</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="topics">
+      <h2>Three things I enjoy</h2>
+      <ul style="text-align:center; list-style:none; padding:0;">
+        <li>Web development — HTML, CSS, JavaScript</li>
+        <li>Learning algorithms and data structures</li>
+        <li>Contributing to open-source projects</li>
+      </ul>
+    </section>
+
+    <aside>
+      <h2>External Resource</h2>
+      <p>Learn more about HTML5 at <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank">Wikipedia</a>.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Created for Coursera final project by <strong>Vũ Huy Dũng</strong></p>
+  </footer>
+</body>
+</html>
